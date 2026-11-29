@@ -1,0 +1,2 @@
+.lyrics_container {display:flex}.fm-volume button{padding:0;color:#a6b4cc}.dc-badges span{display:inline-flex;align-items:center}.lyric_item{min-height:32px}.motion-paused .ov-spinner,.motion-paused .ov-spinner-2,.motion-paused .ov-hint,.motion-paused .equalizer i{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.001ms!important;transition-duration:.001ms!important}}

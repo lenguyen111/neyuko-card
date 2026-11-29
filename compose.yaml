@@ -1,0 +1,8 @@
+services:
+  profile:
+    build: .
+    ports:
+      - "8080:3000"
+    restart: unless-stopped
+    volumes:
+      - ./public/music:/app/public/music:ro
