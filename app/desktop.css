@@ -6,3 +6,14 @@
 .cursor-trail{mix-blend-mode:screen;opacity:.94;will-change:contents}
 .scene-clock,.scene-clock *{-webkit-user-select:none!important;user-select:none!important}
 .scene-time{font-family:'Nunito Sans',Inter,sans-serif;font-weight:400;letter-spacing:-.045em;text-shadow:0 0 85px #c4d8ff2e}
+
+/* Let the city own the top of the first screen, then dissolve it into the clock. */
+.scene-panel.clock-scene{--city-hero-height:clamp(360px,58svh,620px);padding:0 0 116px;justify-content:flex-start;gap:clamp(12px,2.2vh,28px);isolation:isolate;overflow:clip}
+.city-time-hero{position:relative;z-index:1;width:100%;height:var(--city-hero-height);flex:none;overflow:visible;background:transparent}
+.city-time-hero iframe{display:block;width:100%;height:100%;border:0;background:#080b10}
+.city-time-hero::after{content:"";position:absolute;z-index:2;left:0;right:0;bottom:clamp(-100px,-10vh,-70px);height:clamp(150px,22vh,230px);pointer-events:none;background:linear-gradient(180deg,rgba(8,11,16,0) 0%,rgba(8,11,16,.28) 22%,rgba(8,11,16,.96) 55%,rgba(8,11,16,.72) 73%,rgba(8,11,16,0) 100%)}
+.clock-scene .scene-clock{position:relative;z-index:3;margin:0;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:190px}
+.clock-scene .scene-time{font-size:clamp(75px,12vw,164px)}
+.clock-scene .scene-signature{margin-top:8px}
+@media(max-height:720px) and (min-width:761px){.scene-panel.clock-scene{--city-hero-height:clamp(330px,50svh,440px);padding-bottom:92px}.clock-scene .scene-clock{min-height:160px}}
+@media(max-width:760px){.scene-panel.clock-scene{--city-hero-height:clamp(300px,52svh,460px);padding:0 0 100px;gap:12px}.city-time-hero::after{bottom:-62px;height:150px}.clock-scene .scene-clock{min-height:180px}.clock-scene .scene-time{font-size:clamp(68px,17vw,110px)}}
