@@ -5,7 +5,7 @@ import '../public/assets/icons.css';
 import './layout4.css';
 import './desktop.css';
 import './globals.css';
-export const metadata: Metadata = { title: `@ ${config.NAME_OVERRIDE}`, description: 'Personal Profile Card', icons: '/assets/icon.svg', openGraph: { title: `@ ${config.NAME_OVERRIDE}`, description: 'Personal Profile Card', type: 'website' } };
+export const metadata: Metadata = { title: `@ ${config.NAME_OVERRIDE}`, description: 'Personal Profile Card', icons: '/assets/icon.svg?v=n1', openGraph: { title: `@ ${config.NAME_OVERRIDE}`, description: 'Personal Profile Card', type: 'website' } };
 export const viewport: Viewport = { themeColor: '#080a09' };
 export default function RootLayout({ children }: {
     children: ReactNode;
